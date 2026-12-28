@@ -67,8 +67,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=ShivangKaushal&show_icons=true&theme=dracula&hide_border=true" width="48%" />
-  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=ShivangKaushal&theme=dracula&hide_border=true" width="48%" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=ShivangKaushal&show_icons=true&theme=nord&hide_border=true" width="48%" />
+  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=ShivangKaushal&theme=nord&hide_border=true" width="48%" />
 </div>
 
 <br>
