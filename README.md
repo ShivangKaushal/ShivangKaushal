@@ -67,8 +67,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=ShivangKaushal&show_icons=true&theme=dark&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShivangKaushal&theme=dark&hide_border=true" width="48%" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=ShivangKaushal&show_icons=true&theme=dracula&hide_border=true" width="48%" />
+  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=ShivangKaushal&theme=dracula&hide_border=true" width="48%" />
 </div>
 
 <br>
@@ -81,7 +81,7 @@
 
 ### 💡 Daily Tech Quote
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Daily Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Daily Quote" />
 </div>
 
 ---
@@ -89,6 +89,6 @@
 ### 📫 Let's Connect!
 
 <p align="center">
-  <a href="https://linkedin.com/in/shivang-kaushal-3967a7380"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:shivang.25bai10965@vitbhopal.ac.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/shivang-kaushal-3967a7380"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
+  <a href="mailto:shivang.25bai10965@vitbhopal.ac.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
 </p>
