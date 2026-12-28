@@ -81,7 +81,7 @@
 
 ### 💡 Daily Tech Quote
 <div align="center">
-  <img  height="165em" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=rose_pine" alt="Daily Quote" />
+  <img  height="165em" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=nightowl" alt="Daily Quote" />
 </div>
 
 ---
