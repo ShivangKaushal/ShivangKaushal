@@ -67,14 +67,14 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=ShivangKaushal&show_icons=true&theme=radium&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShivangKaushal&theme=radium&hide_border=true" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ShivangKaushal&show_icons=true&theme=dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShivangKaushal&theme=dark&hide_border=true" width="48%" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D Contributions" width="100%" />
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="Animated 3D Contributions" width="100%" />
 </div>
 
 ---
