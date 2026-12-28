@@ -67,7 +67,7 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=ShivangKaushal&show_icons=true&theme=nightowl&hide_border=true" width="48%" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=ShivangKaushal&show_icons=true&theme=rose_pine&hide_border=true" width="48%" />
   <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=ShivangKaushal&theme=rose_pine&hide_border=true" width="48%" />
 </div>
 
@@ -81,7 +81,7 @@
 
 ### 💡 Daily Tech Quote
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Daily Quote" />
+  <img  height="165em" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=rose_pine" alt="Daily Quote" />
 </div>
 
 ---
